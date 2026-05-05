@@ -4,6 +4,16 @@ Interactive Streamlit dashboard for visualizing SNCF train delay data and predic
 
 ---
 
+## 🎓 Academic Context
+
+Group project.
+Completed with Mattéo François and Mathieu Helfer.
+Project carried out at my school, Epitech.
+
+Date of the project: 23/02/2026.
+
+---
+
 ## Prerequisites
 
 - Python 3.9+
